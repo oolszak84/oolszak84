@@ -4,7 +4,6 @@ IT Student @ Technikum Informatyczne, 3 klasa. Educating myself on Cybersecurity
 
 ## Find me
 
-[![GitHub](https://img.shields.io/badge/GitHub-oolszak84-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oolszak84)
 [![Instagram](https://camo.githubusercontent.com/fab4c0a432d53601d35066f35942016da2791ed411087bb5155dda7b6c8f8d77/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f496e7374616772616d2d2532334534343035462e7376673f6c6f676f3d496e7374616772616d266c6f676f436f6c6f723d7768697465)](https://www.instagram.com/swierzbiec84/)
 
 
@@ -30,7 +29,3 @@ IT Student @ Technikum Informatyczne, 3 klasa. Educating myself on Cybersecurity
 
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
 [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-
-## Stats
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oolszak84&theme=date_night&hide_border=true&layout=compact)](https://github.com/oolszak84)
